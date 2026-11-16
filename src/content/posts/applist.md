@@ -166,7 +166,8 @@ fonts-noto-cjk           # 思源黑体（中日韩字体）
 nerd-fonts               # 编程字体（带图标）
 jetbrains-mono-nerd      # JetBrains Mono Nerd 字体
 inter-font               # Inter 字体
-ttf-maplemono-nf-cn      # JetBrains Maple 字体
+ttf-maplemono-nf-cn      # Maple 字体
+ttf-sarasa-gothic        # 更纱黑体
 ```
 
 ---
@@ -234,6 +235,7 @@ aria2                    # 多线程下载工具
 pokego-bin               # 显示终端宝可梦(AUR)
 tiled                    # 2D 瓦片地图编辑器
 gtranslator              # po编辑工具
+rclone                   # 命令行云存储管理工具
 ```
 
 ---
