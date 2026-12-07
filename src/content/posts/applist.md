@@ -246,6 +246,9 @@ rclone                   # 命令行云存储管理工具
 qemu-full                # QEMU 全功能虚拟机
 virt-manager             # 虚拟机管理 GUI
 swtpm                    # TPM 模拟器（用于安全启动虚拟机）
+docker                   # 容器工具
+qemu-user-static         # 所有架构的用户态翻译器
+qemu-user-static-binfmt  # 注册规则
 ```
 
 ---
